@@ -1,12 +1,12 @@
-import React from 'react'
+import EnhancedForm from "./pages/ExhancedForm";
 
-const App = () => {
+
+function App() {
   return (
-    <>
-    
-    
-    </>
-  )
+    <div className="min-h-screen bg-gray-100">
+      <EnhancedForm/>
+    </div>
+  );
 }
 
-export default App
+export default App;
